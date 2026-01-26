@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quizapp</string>
+    <string name="title_text">Trivia</string>
+    <string name="out_of_text">Question: 1/100</string>
+    <string name="placeholder">Hello there, this is a placeholder for our awesome questions!</string>
+    <string name="true_button">TRUE</string>
+    <string name="false_button">FALSE</string>
+    <string name="next_button">NEXT</string>
+    <string name="correct_answer">Correct!</string>
+    <string name="incorrect">Incorrect!</string>
+    <string name="text_formatted">Question: %d/%d</string>
+    <string name="submit_button">Submit Answer</string>
+</resources>
